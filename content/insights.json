@@ -10,6 +10,60 @@
   {
     "type": "watch",
     "category": "article",
+    "source": "Region Canberra",
+    "url": "https://region.com.au/as-el-nino-sets-in-federal-government-boosts-funding-for-aerial-firefighting/1013192/",
+    "date": "Nov 4, 2026",
+    "title": "As El Niño sets in, Federal Government boosts funding for aerial firefighting",
+    "take": "Canberra is putting more than $150 million over three years into the National Aerial Firefighting Centre, with five federally funded aircraft for 2026-27, including a C-130Q large air tanker and a Citation 550 birddog, on top of the nearly 170 state and territory aircraft NAFC coordinates. With an El Niño underway, the bigger story is the shift toward owning a sovereign core fleet instead of counting on aircraft borrowed from the Northern Hemisphere. Back-to-back seasons in Europe and North America showed how thin the shared fleet model gets when everyone is busy at once, and more countries are going to be working through that same program design question."
+  },
+  {
+    "type": "watch",
+    "category": "article",
+    "source": "National Interagency Fire Center",
+    "url": "https://www.nifc.gov/nicc-files/predictive/outlooks/monthly_seasonal_outlook.pdf",
+    "date": "Nov 2, 2026",
+    "title": "November 2026 to February 2027 Wildland Fire Outlook",
+    "take": "The national picture has finally quieted down, with Preparedness Level 1 since October 14 and nearly the entire country at normal fire potential through February. The year-to-date numbers are what matter: 9.39 million acres and 67,640 fires through October, 146% and 133% of the ten-year average. The main driver going forward is a very strong El Niño expected to peak late November into December, with a possible sudden stratospheric warming adding uncertainty forecasters have never seen paired with an event that strong. The off season is when 2027 staffing, contracts, and training get locked in, and a year like this one should set the baseline for that planning, not be written off as an outlier."
+  },
+  {
+    "type": "watch",
+    "category": "business",
+    "source": "NBC Montana",
+    "url": "https://nbcmontana.com/news/local/bridger-aerospace-awarded-53-million-federal-contract-for-2027-wildfire-season",
+    "date": "Oct 15, 2026",
+    "title": "Bridger Aerospace awarded $5.3 million federal contract for 2027 wildfire season",
+    "take": "Interior awarded Bridger a 220-day exclusive-use task order for 2027 air attack in support of the U.S. Wildland Fire Service, worth at least $5.3 million. The same King Air 350 flew a 112-day task order this summer. Nearly doubling the exclusive-use period, with a start around March 1 and coverage into early October, is a federal agency writing a longer season directly into its contracts. Expect that to become the norm for air supervision and surveillance platforms, and plan staffing and qualifications on your side to match."
+  },
+  {
+    "type": "watch",
+    "category": "article",
+    "source": "DRONELIFE",
+    "url": "https://dronelife.com/2026/10/02/drone-incursions-wildfires-2026/",
+    "date": "Oct 2, 2026",
+    "title": "Drone Incursions at Wildfires Surge as Aircraft Face More Groundings",
+    "take": "By September 1 there had been 74 reported drone incursions on wildfires this year, up from 53 in 2025 and 32 in 2024, and aircraft were diverted 78% of the time one occurred. Washington accounted for 45 of them, clustered around the Spokane area fires where homes were burning. Every diversion is a lost drop at the moment it may have mattered most. Incursions are now a predictable hazard on interface fires, and they belong in the {{link:/services/aerial-firefighting-programs}}airspace plan{{/link}} from the start: detection capability, a law enforcement contact for TFR violations, and a public message ready before the first shutdown."
+  },
+  {
+    "type": "watch",
+    "category": "business",
+    "source": "Heli-Ops Magazine",
+    "url": "https://www.heliopsmag.com/airattack/news/avincis-strengthens-europes-wildfire-response-capacity-with-five-mcdermott-214st-helicopters/",
+    "date": "Sep 10, 2026",
+    "title": "Avincis strengthens Europe's wildfire response capacity with five McDermott 214ST helicopters",
+    "take": "Avincis flew more than 12,600 firefighting hours across Spain, Portugal, and Italy through August 31, almost 90% ahead of the same point in 2025, and has signed a letter of intent for five 214ST helicopters from Australia's McDermott Aviation. A European operator sourcing medium helicopters from an Australian one says a lot about where capacity stands. Firefighting-configured rotor wing is getting scarce worldwide, and the agencies and countries that wait until spring to secure it will be competing with everyone who had a hard 2026."
+  },
+  {
+    "type": "watch",
+    "category": "article",
+    "source": "U.S. Army",
+    "url": "https://www.army.mil/article/295066/one_team_one_fight_maffs_surpasses_one_million_gallons_of_fire_retardant_delivered_in_2026",
+    "date": "Sep 2, 2026",
+    "title": "One Team, One Fight: MAFFS surpasses one million gallons of fire retardant delivered in 2026",
+    "take": "MAFFS crossed one million gallons of retardant on August 28 and reached 1,070,017 by August 31, already more than all of 2024 (871,205) or 2025 (410,810). The program is built as surge capacity, activated only when contract airtankers are committed, so that total is a direct measure of how often the contract fleet ran out of room this summer. Surge aircraft only help if the airtanker base behind them can mix and load at the same pace, which makes base capacity and retardant logistics part of any honest conversation about 2027 airtanker numbers."
+  },
+  {
+    "type": "watch",
+    "category": "article",
     "source": "Texas A&M Forest Service",
     "url": "https://tfsweb.tamu.edu/ross-fire-becomes-largest-summer-wildfire-in-texas/",
     "date": "Sep 4, 2026",
